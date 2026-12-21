@@ -497,5 +497,65 @@
     "platform": [
       "Web"
     ]
+  },
+  {
+    "id": "seele_ai",
+    "name": "Seele AI",
+    "maker": "Seele AI",
+    "tagline": "Build and playtest games from natural language in a browser.",
+    "category": "nocode_automation",
+    "subcategory": "no-code-app-builder",
+    "definition": "Seele AI generates game logic, scenes and assets from a description. Developers can revise the game in chat and play it in the browser.",
+    "why_it_matters": "A level designer can check whether a jump is reachable while adjusting the layout. A published web build gives teammates a shared version to review.",
+    "workplace_use_cases": [
+      "Tune movement and scoring for a browser game",
+      "Share a playable level for a design review"
+    ],
+    "who_uses_it": [
+      "Independent game developers",
+      "Level designers"
+    ],
+    "how_to_use": "Describe the objective, controls and win condition. Play the scene, ask for one change to the rules, then test the same sequence again.",
+    "key_features": [
+      "Prompt-based game generation",
+      "3D asset creation",
+      "Browser playtesting",
+      "Web publishing"
+    ],
+    "pricing": {
+      "model": "freemium",
+      "has_free_tier": true,
+      "free_tier_details": "Sign in for 360 starter Koins. Web publishing is available on Free. Further edits may require a subscription.",
+      "paid_plans": [
+        {
+          "name": "Standard",
+          "price": "$20/month",
+          "notes": "Project downloads and Android builds."
+        },
+        {
+          "name": "Pro",
+          "price": "$100/month",
+          "notes": "Commercial licensing. Introductory discounts may apply."
+        },
+        {
+          "name": "Ultra",
+          "price": "$200/month",
+          "notes": "Higher usage allowance."
+        }
+      ],
+      "pricing_last_verified": "2026-12-21"
+    },
+    "official_url": "https://www.seeles.ai/",
+    "logo_source_note": "No logo supplied",
+    "related_tools": [
+      "bubble_ai",
+      "flutterflow_ai"
+    ],
+    "launched": "Not confirmed",
+    "platform": [
+      "Web",
+      "Desktop",
+      "API"
+    ]
   }
 ]
